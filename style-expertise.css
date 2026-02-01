@@ -1,0 +1,494 @@
+/* ===================================
+   EXPERTISE & RECOGNITION (Premium List Design)
+   =================================== */
+
+:root {
+    --expertise-bg: var(--bg-color);
+    /* Map to global bg */
+    --expertise-text: var(--text-primary);
+    /* Map to global text */
+    --expertise-accent: var(--accent-color);
+}
+
+/* Section Containers */
+.section-premium {
+    background-color: var(--expertise-bg);
+    padding: 8rem 5%;
+    position: relative;
+    color: var(--expertise-text);
+}
+
+.expertise-container,
+.recognition-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* 1. Expertise Section (List Layout) */
+.expertise-header {
+    margin-bottom: 4rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.expertise-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 5rem;
+    /* Larger impact */
+    text-transform: uppercase;
+    font-weight: 800;
+    margin: 0;
+    letter-spacing: -2px;
+    color: var(--text-primary);
+    line-height: 0.9;
+}
+
+.expertise-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 8rem;
+}
+
+.expertise-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    background: transparent;
+    transition: all 0.4s ease;
+    min-height: 250px;
+    /* Ensure consistent height */
+    position: relative;
+    overflow: hidden;
+}
+
+.expertise-item:hover {
+    background: rgba(255, 255, 255, 0.03);
+    border-color: var(--expertise-accent);
+    transform: translateY(-5px);
+}
+
+/* Header Row inside Card */
+.expertise-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+}
+
+/* Number */
+.expertise-num {
+    font-family: 'Space Grotesk', monospace;
+    font-size: 1rem;
+    color: var(--text-secondary);
+    opacity: 0.7;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.2rem 0.6rem;
+    border-radius: 50px;
+}
+
+/* Name */
+.expertise-name {
+    font-family: 'Syne', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--text-primary);
+    line-height: 1;
+    margin-top: auto;
+    /* Push to bottom */
+}
+
+.expertise-item:hover .expertise-name {
+    color: var(--expertise-accent);
+}
+
+/* Arrow/Icon Area */
+.expertise-icon-wrapper {
+    position: absolute;
+    top: 2.5rem;
+    right: 2.5rem;
+}
+
+.expertise-arrow {
+    font-size: 1.5rem;
+    transition: all 0.4s ease;
+    color: var(--text-secondary);
+}
+
+.expertise-item:hover .expertise-arrow {
+    transform: rotate(-45deg);
+    color: var(--expertise-accent);
+}
+
+
+/* 2. Recognition Section */
+.recognition-header {
+    text-align: center;
+    margin-bottom: 5rem;
+    position: relative;
+    padding-top: 4rem;
+    /* Separation */
+}
+
+.recognition-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 3rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.recognition-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.recognition-card {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 3rem 2rem;
+    text-align: left;
+    /* Aligned left for premium feel */
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.recognition-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 2px;
+    height: 100%;
+    background: var(--expertise-accent);
+    transform: scaleY(0);
+    transition: transform 0.3s ease;
+    transform-origin: bottom;
+}
+
+.recognition-card:hover {
+    background: rgba(255, 255, 255, 0.02);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.recognition-card:hover::before {
+    transform: scaleY(1);
+    transform-origin: top;
+}
+
+.recognition-card h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+.recognition-card p {
+    font-family: 'Space Grotesk', monospace;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .expertise-item {
+        grid-template-columns: 0.5fr 2fr 0.5fr;
+    }
+
+    .expertise-name {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .expertise-title {
+        font-size: 3rem;
+    }
+
+    .expertise-item {
+        grid-template-columns: auto 1fr auto;
+        gap: 1rem;
+        padding: 2rem 0;
+    }
+
+    .expertise-num {
+        font-size: 1rem;
+    }
+
+    .expertise-name {
+        font-size: 1.5rem;
+    }
+
+    .expertise-arrow {
+        font-size: 1.5rem;
+    }
+
+    .recognition-card {
+        text-align: center;
+    }
+}
+
+/* ===================================
+   CLIENTS MARQUEE (Preserved)
+   =================================== */
+.clients-section {
+    padding: 4rem 0;
+    background-color: var(--expertise-bg);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    overflow: hidden;
+}
+
+.clients-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+.clients-label-wrapper {
+    margin-bottom: 3rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    opacity: 0.6;
+}
+
+.clients-label {
+    font-family: 'Space Grotesk', monospace;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.clients-arrow {
+    color: var(--expertise-accent);
+    animation: bounce-small 2s infinite;
+}
+
+@keyframes bounce-small {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(3px);
+    }
+}
+
+.marquee-wrapper {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+    width: 100%;
+}
+
+.marquee-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 6rem;
+    animation: scroll 30s linear infinite;
+    min-width: 100%;
+    flex-shrink: 0;
+    padding-right: 6rem;
+}
+
+.marquee-wrapper:hover .marquee-content {
+    animation-play-state: paused;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+.client-logo {
+    opacity: 0.5;
+    transition: all 0.3s ease;
+    filter: grayscale(100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+    flex: 0 0 auto;
+}
+
+.client-logo:hover {
+    opacity: 1;
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+
+.client-logo svg {
+    height: 40px;
+    width: auto;
+    fill: currentColor;
+    color: var(--text-primary);
+}
+
+/* ===================================
+   DETAILED SERVICES PAGE STYLES
+   =================================== */
+
+.services-grid-detailed {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-bottom: 8rem;
+}
+
+.service-card-detailed {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 3rem;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card-detailed:hover {
+    background: rgba(255, 255, 255, 0.04);
+    border-color: var(--accent-color);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.service-card-detailed .service-num {
+    font-family: 'Space Grotesk', monospace;
+    font-size: 1.2rem;
+    color: var(--accent-color);
+    margin-bottom: 1.5rem;
+    display: block;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: fit-content;
+    padding: 0.3rem 0.8rem;
+    border-radius: 50px;
+}
+
+.service-card-detailed h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    color: var(--text-primary);
+    text-transform: uppercase;
+}
+
+.service-card-detailed p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    font-size: 1.05rem;
+}
+
+.service-sublist {
+    list-style: none;
+    padding: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.service-sublist li {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    background: var(--card-bg);
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    opacity: 0.9;
+}
+
+/* Process Section */
+.process-section {
+    padding: 8rem 0;
+    background: linear-gradient(to bottom, var(--bg-color), #050505);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 4rem;
+}
+
+.process-step {
+    text-align: left;
+    position: relative;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.process-step::before {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: 0;
+    width: 0%;
+    height: 5px;
+    background: var(--accent-color);
+    transition: width 0.5s ease;
+}
+
+.process-step:hover::before {
+    width: 100%;
+}
+
+.process-num {
+    font-family: 'Space Grotesk', monospace;
+    font-size: 3rem;
+    color: rgba(255, 255, 255, 0.1);
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.process-step h4 {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--text-primary);
+}
+
+.process-step p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+    .services-grid-detailed {
+        grid-template-columns: 1fr;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+}

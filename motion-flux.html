@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motion Flux | Case Study</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Inline specific override for header to be transparent initially */
+        .navbar {
+            mix-blend-mode: normal;
+        }
+
+        /* Ensure social grid handles images well */
+        .social-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .social-grid-3 img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .social-grid-3 img:hover {
+            transform: scale(1.02);
+        }
+
+        @media (max-width: 768px) {
+            .social-grid-3 {
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body class="case-study-page">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo"><a href="index.html">MR</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li>
+                <a href="about.html">About Us
+                    <svg class="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M1 1L5 5L9 1"></path>
+                    </svg>
+                </a>
+            </li>
+            <li><a href="services.html">Services</a></li>
+            <li>
+                <a href="projects.html" class="active">Projects
+                    <svg class="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M1 1L5 5L9 1"></path>
+                    </svg>
+                </a>
+            </li>
+            <li><a href="contact.html">Contacts</a></li>
+            <li class="nav-separator"></li>
+
+            <li>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="cs-hero">
+        <div class="cs-hero-bg">
+            <img src="Group 20.png" alt="Motion Flux Hero">
+            <div class="overlay"></div>
+        </div>
+        <!-- <div class="cs-hero-content fade-up">
+            <p class="role-badge">Lead Designer / Motion Artist</p>
+            <h1>Motion Flux<span class="dot">.</span></h1>
+            <p class="cs-subheadline">Motion Graphics & Visual Identity</p>
+        </div> -->
+    </header>
+
+    <!-- Project Overview -->
+    <section class="cs-overview section">
+        <div class="overview-grid fade-up">
+            <div class="overview-item">
+                <h3>Client</h3>
+                <a href="https://www.instagram.com/motion_flux_/">Motion Flux</a>
+            </div>
+            <div class="overview-item">
+                <h3>Timeline</h3>
+                <p>2026</p>
+            </div>
+            <div class="overview-item">
+                <h3>Services</h3>
+                <p>Post Design<br>Visual Identity<br>Brand Strategy</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenge & Strategy -->
+    <section class="cs-details section">
+        <div class="container fade-up">
+            <h2 class="section-title">The Vision</h2>
+            <div class="text-content">
+                <p class="big-text">"Design that moves. Identity that flows."</p>
+                <p>Motion Flux required a dynamic brand identity that reflects the fluidity and energy of motion
+                    graphics. The visual system is built on kinetic typography, bold contrasts, and seamless
+                    transitions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Gallery: All Work -->
+    <section class="cs-social section">
+        <div class="container fade-up">
+            <h2 class="section-title">Project Gallery</h2>
+            <div class="social-grid-3">
+                <img src="Motion Flux/Artboard 1.png" alt="Motion Flux 1">
+                <img src="Motion Flux/Artboard 2.png" alt="Motion Flux 2">
+                <img src="Motion Flux/Artboard 3.png" alt="Motion Flux 3">
+                <img src="Motion Flux/Artboard 4.png" alt="Motion Flux 4">
+                <img src="Motion Flux/Artboard 5.png" alt="Motion Flux 5">
+                <img src="Motion Flux/Artboard 6.png" alt="Motion Flux 6">
+                <img src="Motion Flux/Artboard 7.png" alt="Motion Flux 7">
+                <img src="Motion Flux/Artboard 1@3x.jpg" alt="Motion Flux 8">
+                <img src="Motion Flux/Artboard 2@3x.jpg" alt="Motion Flux 9">
+                <img src="Motion Flux/Artboard 3@3x.jpg" alt="Motion Flux 10">
+                <img src="Motion Flux/Artboard3.png" alt="Motion Flux 11">
+                <img src="Motion Flux/Artboard4.png" alt="Motion Flux 12">
+            </div>
+        </div>
+    </section>
+
+    <!-- MORE PROJECTS (3 Posts) -->
+    <section class="section portfolio-section" style="padding-top: 0;">
+        <h2 class="section-title fade-up" style="font-size: 2rem; margin-bottom: 2rem;">More Selected Works</h2>
+        <div class="horizontal-scroll-container">
+            <div class="scroll-track">
+                <!-- Project 1: Vaidic Tea -->
+                <div class="project-card-scroll fade-up" onclick="window.location.href='vaidic-tea.html'">
+                    <div class="project-image">
+                        <img src="Vaidic Tea/Group 8.png" alt="Vaidic Tea">
+                    </div>
+                    <div class="project-info">
+                        <h3>Vaidic Tea</h3>
+                        <p>Branding / Social Media</p>
+                    </div>
+                </div>
+
+                <!-- Project 2: dldCompany -->
+                <div class="project-card-scroll fade-up" onclick="window.location.href='dldcompany.html'">
+                    <div class="project-image">
+                        <img src="dldCompany/Group 3.png" alt="dldCompany">
+                    </div>
+                    <div class="project-info">
+                        <h3>dldCompany</h3>
+                        <p>Visual Identity</p>
+                    </div>
+                </div>
+                <!-- Project 3: Madhav Medikal -->
+                <div class="project-card-scroll fade-up" onclick="window.location.href='madhav-medikal.html'">
+                    <div class="project-image">
+                        <img src="Group 17.png" alt="Madhav Medikal">
+                    </div>
+                    <div class="project-info">
+                        <h3>Madhav Medikal</h3>
+                        <p>Medical Branding</p>
+                    </div>
+                </div>
+
+                <!-- Project 4: Alli Wood -->
+                <div class="project-card-scroll fade-up" onclick="window.location.href='alli-wood.html'">
+                    <div class="project-image">
+                        <img src="Group 1.png" alt="Alli Wood">
+                    </div>
+                    <div class="project-info">
+                        <h3>Alli Wood</h3>
+                        <p>Furniture Design</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content fade-up">
+            <p class="copyright">© 2026 Meet Rakhasya.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

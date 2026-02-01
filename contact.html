@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Meet Rakhasya</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Syne:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style-hero-premium.css">
+    <style>
+        /* Contact Page Specific Styles */
+        .contact-section {
+            padding: 8rem 5% 4rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 6rem;
+            align-items: start;
+        }
+
+        /* Left Column: Form */
+        .contact-form-premium {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 3rem;
+            border-radius: 16px;
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.8rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 1rem 0;
+            color: white;
+            font-family: 'Inter', sans-serif;
+            font-size: 1.1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--accent-color);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        /* Service Tags */
+        .form-tags-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+        }
+
+        .form-tag {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+
+        .form-tag:hover,
+        .form-tag.active {
+            background: var(--accent-color);
+            color: white;
+            border-color: var(--accent-color);
+        }
+
+        /* Right Column: Info */
+        .contact-info-premium h2 {
+            font-family: 'Syne', sans-serif;
+            font-size: 3rem;
+            margin-bottom: 2rem;
+            line-height: 1.1;
+        }
+
+        .info-group {
+            margin-bottom: 3rem;
+        }
+
+        .info-label {
+            display: block;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .info-value {
+            font-size: 1.5rem;
+            color: white;
+            text-decoration: none;
+            font-family: 'Syne', sans-serif;
+            transition: color 0.3s ease;
+        }
+
+        .info-value:hover {
+            color: var(--accent-color);
+        }
+
+        .submit-btn {
+            background: white;
+            color: black;
+            border: none;
+            padding: 1.2rem 3rem;
+            border-radius: 50px;
+            font-family: 'Syne', sans-serif;
+            font-weight: 700;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 1rem;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        @media (max-width: 1024px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+            }
+
+            .contact-info-premium {
+                order: -1;
+                /* Info first on mobile */
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="global-bg-animation"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">MR</div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li>
+                <a href="about.html">About Us
+                    <svg class="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M1 1L5 5L9 1"></path>
+                    </svg>
+                </a>
+            </li>
+            <li><a href="services.html">Services</a></li>
+            <li>
+                <a href="projects.html">Projects
+                    <svg class="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M1 1L5 5L9 1"></path>
+                    </svg>
+                </a>
+            </li>
+            <li><a href="contact.html" class="active">Contacts</a></li>
+            <li class="nav-separator"></li>
+
+            <li>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content (Centered & Full Height) -->
+    <section class="contact-section full-height-centered">
+        <div class="contact-centered fade-up">
+            <p class="role-badge" style="margin: 0 auto 2rem;">Get in Touch</p>
+            <h1 class="contact-headline">Let's Start a Project<span class="dot">.</span></h1>
+            <p class="cs-subheadline" style="max-width: 600px; margin: 0 auto 4rem;">
+                Tell us about your vision. We'll help you build it.
+            </p>
+
+            <div class="contact-links-large">
+                <a href="mailto:meetrakhasya@gmail.com" class="contact-link-item">
+                    <span class="link-label">Email Us</span>
+                    <span class="link-value">meetrakhasya@gmail.com</span>
+                </a>
+
+                <a href="tel:+919974300938" class="contact-link-item">
+                    <span class="link-label">Call Us</span>
+                    <span class="link-value">+91 99743 00938</span>
+                </a>
+            </div>
+
+            <div class="social-links-large">
+                <a href="https://www.instagram.com/rakhasyameet/" target="_blank" class="social-btn">
+                    Instagram <span>↗</span>
+                </a>
+                <a href="https://www.linkedin.com/in/meet-rakhasya-438b73255/" target="_blank" class="social-btn">
+                    LinkedIn <span>↗</span>
+                </a>
+            </div>
+
+            <div class="availability-badge">
+                <span class="status-dot"></span>
+                <span>Currently accepting new projects</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="border-top: 1px solid rgba(255,255,255,0.05); padding: 2rem 5%; text-align: center;">
+        <p class="copyright">© 2026 Meet Rakhasya. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Simple Tag Selection Logic
+        document.querySelectorAll('.form-tag').forEach(tag => {
+            tag.addEventListener('click', function () {
+                // Determine if this is a single select group (Budget) or multi (Services)
+                // For simplicity, we'll allow multi select for now or just visual toggle
+                // Logic already in onclick attribute for basic toggle
+            });
+        });
+    </script>
+</body>
+
+</html>

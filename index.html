@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet Rakhasya | Cinematic Brand Identities</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Syne:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style-about-stokt.css">
+    <link rel="stylesheet" href="style-hero-premium.css">
+    <link rel="stylesheet" href="style-expertise.css">
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+    <div class="global-bg-animation"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">MR</div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li>
+                <a href="about.html">About Us
+                    <svg class="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M1 1L5 5L9 1"></path>
+                    </svg>
+                </a>
+            </li>
+            <li><a href="services.html">Services</a></li>
+            <li>
+                <a href="projects.html">Projects
+                    <svg class="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M1 1L5 5L9 1"></path>
+                    </svg>
+                </a>
+            </li>
+            <li><a href="contact.html">Contacts</a></li>
+            <li class="nav-separator"></li>
+
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section with 3D Canvas (Premium Redesign) -->
+    <header class="hero hero-premium">
+        <!-- Background Elements -->
+        <div class="hero-premium-bg"></div>
+
+        <div class="hero-container">
+            <!-- Left: Typography & Content -->
+            <div class="hero-text-content fade-up">
+                <div class="hero-label-wrapper">
+                    <span class="hero-label">[ Meet Rakhasya ]</span>
+                    <span class="hero-arrow">→</span>
+                </div>
+
+                <h1 class="hero-headline">
+                    CRAFTING DIGITAL<br>
+                    <span class="text-highlight">REALITY</span>
+                </h1>
+
+                <p class="hero-subtext">
+                    Multidisciplinary designer specializing in <strong>cinematic brand identities</strong>,
+                    motion, and high-impact digital experiences.
+                </p>
+
+                <div class="hero-cta-group fade-up delay-200">
+                    <a href="#work" class="btn btn-premium-primary">
+                        View Work <span class="btn-arrow">↗</span>
+                    </a>
+                    <a href="#contact" class="btn btn-premium-outline">
+                        Let's Talk <span class="btn-arrow">→</span>
+                    </a>
+                </div>
+
+                <div class="hero-scroll-indicator">
+                    <span>Scroll for more</span>
+                    <span class="scroll-arrow">↓</span>
+                </div>
+            </div>
+
+            <!-- Right: 3D Visual -->
+            <div class="hero-visual">
+                <canvas id="hero-canvas"></canvas>
+            </div>
+        </div>
+    </header>
+
+    <!-- Clients Marquee Section -->
+    <section class="clients-section fade-up">
+        <div class="clients-container">
+
+            <div class="clients-label-wrapper">
+                <span class="clients-label">[ MOVING FORWARD TOGETHER ]</span>
+                <span class="clients-arrow">↓</span>
+            </div>
+
+            <div class="marquee-wrapper">
+                <!-- Content duplicated for infinite scroll effect -->
+                <!-- Set 1 -->
+                <!-- Set 1 -->
+                <div class="marquee-content">
+                    <!-- dldCompany -->
+                    <div class="client-logo" title="dldCompany">
+                        <svg viewBox="0 0 140 40" height="40" width="140">
+                            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
+                                font-family="sans-serif" font-weight="800" font-size="24">dldCompany</text>
+                        </svg>
+                    </div>
+                    <!-- Dhrumik Films -->
+                    <div class="client-logo" title="Dhrumik Films Entertainment">
+                        <svg viewBox="0 0 200 40" height="40" width="260">
+                            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
+                                font-family="serif" font-weight="700" font-size="20">Dhrumik Films Entertainment</text>
+                        </svg>
+                    </div>
+                    <!-- Vaidic Tea -->
+                    <div class="client-logo" title="Vaidic Tea">
+                        <svg viewBox="0 0 120 40" height="40" width="120">
+                            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
+                                font-family="serif" font-style="italic" font-weight="700" font-size="24">Vaidic
+                                Tea</text>
+                        </svg>
+                    </div>
+                    <!-- Alli Furniture -->
+                    <div class="client-logo" title="Alli Furniture">
+                        <svg viewBox="0 0 150 40" height="40" width="150">
+                            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
+                                font-family="sans-serif" font-weight="900" font-size="22">Alli Furniture</text>
+                        </svg>
+                    </div>
+                    <!-- Arena Animation -->
+                    <div class="client-logo" title="Arena Animation">
+                        <svg viewBox="0 0 180 40" height="40" width="220">
+                            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
+                                font-family="sans-serif" font-weight="700" font-size="22">ARENA ANIMATION</text>
+                        </svg>
+                    </div>
+                    <!-- Motion Flux -->
+                    <div class="client-logo" title="Motion Flux">
+                        <svg viewBox="0 0 140 40" height="40" width="140">
+                            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
+                                font-family="sans-serif" font-style="italic" font-weight="900" font-size="24">Motion
+                                Flux</text>
+                        </svg>
+                    </div>
+                    <!-- Deo Dap -->
+                    <div class="client-logo" title="Deo Dap">
+                        <svg viewBox="0 0 100 40" height="40" width="130">
+                            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
+                                font-family="sans-serif" font-weight="900" font-size="26">Deo Dap</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Set 2 (Duplicate for smooth scroll) -->
+                <div class="marquee-content" aria-hidden="true">
+                    <!-- dldCompany -->
+                    <div class="client-logo" title="dldCompany">
+                        <svg viewBox="0 0 140 40" height="40" width="160">
+                            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
+                                font-family="sans-serif" font-weight="800" font-size="24">dldCompany</text>
+                        </svg>
+                    </div>
+                    <!-- Dhrumik Films -->
+                    <div class="client-logo" title="Dhrumik Films Entertainment">
+                        <svg viewBox="0 0 200 40" height="40" width="200">
+                            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
+                                font-family="serif" font-weight="700" font-size="20">Dhrumik Films</text>
+                        </svg>
+                    </div>
+                    <!-- Vaidic Tea -->
+                    <div class="client-logo" title="Vaidic Tea">
+                        <svg viewBox="0 0 120 40" height="40" width="120">
+                            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
+                                font-family="serif" font-style="italic" font-weight="700" font-size="24">Vaidic
+                                Tea</text>
+                        </svg>
+                    </div>
+                    <!-- Alli Furniture -->
+                    <div class="client-logo" title="Alli Furniture">
+                        <svg viewBox="0 0 150 40" height="40" width="150">
+                            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
+                                font-family="sans-serif" font-weight="900" font-size="22">Alli Furniture</text>
+                        </svg>
+                    </div>
+                    <!-- Arena Animation -->
+                    <div class="client-logo" title="Arena Animation">
+                        <svg viewBox="0 0 180 40" height="40" width="180">
+                            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
+                                font-family="sans-serif" font-weight="700" font-size="22">ARENA ANIMATION</text>
+                        </svg>
+                    </div>
+                    <!-- Motion Flux -->
+                    <div class="client-logo" title="Motion Flux">
+                        <svg viewBox="0 0 140 40" height="40" width="140">
+                            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
+                                font-family="sans-serif" font-style="italic" font-weight="900" font-size="24">Motion
+                                Flux</text>
+                        </svg>
+                    </div>
+                    <!-- Deo Dap -->
+                    <div class="client-logo" title="Deo Dap">
+                        <svg viewBox="0 0 100 40" height="40" width="100">
+                            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="currentColor"
+                                font-family="sans-serif" font-weight="900" font-size="26">Deo Dap</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Intro Section (Replaces Heavy Stokt) -->
+    <section class="section about-intro" style="padding: 6rem 5%; background: var(--bg-color);">
+        <div class="about-grid"
+            style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; max-width: 1400px; margin: 0 auto;">
+            <div class="about-text fade-up">
+                <h2 style="font-size: 3rem; margin-bottom: 1.5rem; font-family: 'Syne', sans-serif;">The Story
+                    Behind<br>The Design.</h2>
+                <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 2rem; font-size: 1.1rem;">
+                    Meet Rakhasya is a multidisciplinary designer based in India, specializing in bold, cinematic brand
+                    identities.
+                    With a focus on motion and digital craftsmanship, he helps brands find their visual voice.
+                </p>
+                <a href="about.html" class="cta-button outline">Read Full Story</a>
+            </div>
+            <div class="about-image fade-up" style="position: relative;">
+                <img src="my-photo.jpg" alt="Meet Rakhasya"
+                    style="width: 100%; border-radius: 12px; filter: grayscale(100%); transition: all 0.5s ease;">
+                <div class="overlay"
+                    style="position: absolute; inset: 0; background: rgba(0,0,0,0.2); border-radius: 12px;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Selected Works Section -->
+    <section id="work" class="section portfolio-section">
+        <h2 class="section-title fade-up">Selected Works</h2>
+        <div class="horizontal-scroll-container">
+            <div class="scroll-track">
+                <!-- Project 1 -->
+                <div class="project-card-scroll fade-up" onclick="window.location.href='vaidic-tea.html'">
+                    <div class="project-image">
+                        <img src="Vaidic Tea/Group 8.png" alt="Vaidic Tea Branding">
+                    </div>
+                    <div class="project-info">
+                        <h3>Vaidic Tea</h3>
+                        <p>Social Media Post Design</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card-scroll fade-up" onclick="window.location.href='dldcompany.html'">
+                    <div class="project-image">
+                        <img src="dldCompany/Group 3.png" alt="dldCompany">
+                    </div>
+                    <div class="project-info">
+                        <h3>dldCompany</h3>
+                        <p>Social Media Post Design</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card-scroll fade-up" onclick="window.location.href='motion-flux.html'">
+                    <div class="project-image">
+                        <img src="Group 20.png" alt="Group 20">
+                    </div>
+                    <div class="project-info">
+                        <h3>Motion Flux</h3>
+                        <p>Post Design / Identity</p>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card-scroll fade-up" onclick="window.location.href='madhav-medikal.html'">
+                    <div class="project-image">
+                        <img src="Group 17.png" alt="Madhav Medikal">
+                    </div>
+                    <div class="project-info">
+                        <h3>Madhav Medikal</h3>
+                        <p>Medical Branding</p>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card-scroll fade-up" onclick="window.location.href='alli-wood.html'">
+                    <div class="project-image">
+                        <img src="Group 1.png" alt="Alli Wood"
+                            style="object-fit: contain; background-color: var(--card-bg);">
+                    </div>
+                    <div class="project-info">
+                        <h3>Alli Wood</h3>
+                        <p>Furniture Design</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise & Recognition Section -->
+    <section id="services" class="section-premium">
+        <!-- Expertise -->
+        <div class="expertise-container fade-up">
+            <div class="expertise-header">
+                <h2 class="expertise-title">Expertise</h2>
+            </div>
+
+            <div class="expertise-list">
+                <!-- Row 1 -->
+                <div class="expertise-item">
+                    <span class="expertise-num">(01)</span>
+                    <span class="expertise-name">Brand Strategy</span>
+                    <div class="expertise-icon-wrapper">
+                        <span class="expertise-arrow">→</span>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="expertise-item">
+                    <span class="expertise-num">(02)</span>
+                    <span class="expertise-name">Visual Identity</span>
+                    <div class="expertise-icon-wrapper">
+                        <span class="expertise-arrow">→</span>
+                    </div>
+                </div>
+
+                <!-- Row 3 -->
+                <div class="expertise-item">
+                    <span class="expertise-num">(03)</span>
+                    <span class="expertise-name">Social Media Management</span>
+                    <div class="expertise-icon-wrapper">
+                        <span class="expertise-arrow">→</span>
+                    </div>
+                </div>
+
+                <!-- Row 4 -->
+                <div class="expertise-item">
+                    <span class="expertise-num">(04)</span>
+                    <span class="expertise-name">UI/UX Design</span>
+                    <div class="expertise-icon-wrapper">
+                        <span class="expertise-arrow">→</span>
+                    </div>
+                </div>
+
+                <!-- Row 5 -->
+                <div class="expertise-item">
+                    <span class="expertise-num">(05)</span>
+                    <span class="expertise-name">Content Creation</span>
+                    <div class="expertise-icon-wrapper">
+                        <span class="expertise-arrow">→</span>
+                    </div>
+                </div>
+
+                <!-- Row 6 -->
+                <div class="expertise-item">
+                    <span class="expertise-num">(06)</span>
+                    <span class="expertise-name">Graphics Design</span>
+                    <div class="expertise-icon-wrapper">
+                        <span class="expertise-arrow">→</span>
+                    </div>
+                </div>
+
+                <!-- Row 7 -->
+                <div class="expertise-item">
+                    <span class="expertise-num">(07)</span>
+                    <span class="expertise-name">Printing Design</span>
+                    <div class="expertise-icon-wrapper">
+                        <span class="expertise-arrow">→</span>
+                    </div>
+                </div>
+                <!-- Row 8 -->
+                <div class="expertise-item">
+                    <span class="expertise-num">(08)</span>
+                    <span class="expertise-name">Web development</span>
+                    <div class="expertise-icon-wrapper">
+                        <span class="expertise-arrow">→</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recognition -->
+        <div class="recognition-container fade-up" id="recognition">
+            <div class="recognition-header">
+                <h2 class="recognition-title">Recognition</h2>
+            </div>
+
+            <div class="recognition-grid">
+                <div class="recognition-card">
+                    <h3>Chambal International Film Festival</h3>
+                    <p>Official Selection & Recognition</p>
+                </div>
+                <div class="recognition-card">
+                    <h3>Web UI/UX Certification</h3>
+                    <p>Advanced User Interface & Experience Design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content fade-up">
+            <h2>Let's Create Something Cinematic.</h2>
+            <div class="footer-links"
+                style="display: flex; flex-direction: column; align-items: center; gap: 1.5rem; margin-bottom: 2rem;">
+                <a href="mailto:meetrakhasya@gmail.com" class="cta-button">meetrakhasya@gmail.com</a>
+                <a href="tel:+919974300938"
+                    style="color: var(--text-secondary); text-decoration: none; font-size: 1.1rem; letter-spacing: 1px;">+91
+                    99743 00938</a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.instagram.com/rakhasyameet/" target="_blank">Instagram</a>
+                <a href="https://www.linkedin.com/in/meet-rakhasya-438b73255/" target="_blank">LinkedIn</a>
+                <!-- <a href="#">Behance</a> -->
+            </div>
+            <p class="copyright">© 2026 Meet Rakhasya. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="hero-3d.js"></script>
+</body>
+
+</html>

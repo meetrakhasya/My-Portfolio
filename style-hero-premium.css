@@ -1,0 +1,282 @@
+/* ===================================
+   HERO PREMIUM REDESIGN (Inspired by wearestokt.com)
+   =================================== */
+
+/* Hero Premium Container */
+.hero-premium {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background-color: var(--bg-color);
+    /* Uses variable for light/dark support */
+    overflow: hidden;
+    padding: 0;
+    transition: background-color 0.3s ease;
+}
+
+/* 1. Dynamic Gradient Background */
+.hero-premium-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:
+        radial-gradient(circle at 80% 40%, rgba(74, 222, 128, 0.15) 0%, transparent 60%),
+        /* Green glow from right */
+        radial-gradient(circle at 20% 80%, rgba(74, 222, 128, 0.1) 0%, transparent 50%),
+        /* Subtle green hint bottom left */
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.8));
+    /* Overlay for depth */
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* 2. Main Grid Layout */
+.hero-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1600px;
+    /* Wide premium feel */
+    margin: 0 auto;
+    padding: 0 5%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    /* Text slightly wider */
+    align-items: center;
+    height: 100vh;
+}
+
+/* 3. Left Content: Typography */
+.hero-text-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    /* Explicitly left align */
+    text-align: left;
+    /* Explicitly left align text */
+    padding-right: 2rem;
+}
+
+/* Label [ WE ARE ... ] */
+.hero-label-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    opacity: 0.7;
+}
+
+.hero-label {
+    font-family: 'Space Grotesk', monospace;
+    /* Tech feel */
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero-arrow {
+    color: var(--accent-color);
+}
+
+/* Main Headline */
+.hero-headline {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(3.5rem, 5vw, 6rem);
+    /* Responsive giant text */
+    font-weight: 800;
+    line-height: 0.95;
+    color: #e0e0e0;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+}
+
+.text-highlight {
+    color: var(--accent-color);
+    /* Change to Brand Green */
+    -webkit-text-stroke: 1px transparent;
+    /* Optional styling choice */
+}
+
+/* Subtext */
+.hero-subtext {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    max-width: 500px;
+    margin-bottom: 3rem;
+    border-left: 2px solid var(--accent-color);
+    padding-left: 1.5rem;
+}
+
+/* Buttons Group */
+.hero-cta-group {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+}
+
+.btn-premium-primary {
+    background: #e0e0e0;
+    color: #000;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    /* Slightly squared pill */
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    transition: all 0.3s ease;
+}
+
+.btn-premium-primary:hover {
+    background: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(255, 255, 255, 0.2);
+}
+
+.btn-premium-outline {
+    background: rgba(255, 255, 255, 0.05);
+    color: #e0e0e0;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    transition: all 0.3s ease;
+}
+
+.btn-premium-outline:hover {
+    border-color: var(--accent-color);
+    background: rgba(74, 222, 128, 0.1);
+    /* Subtle green tint */
+}
+
+.btn-arrow {
+    transition: transform 0.3s ease;
+}
+
+.btn:hover .btn-arrow {
+    transform: translateX(4px) translateY(-4px);
+}
+
+/* Scroll Indicator */
+.hero-scroll-indicator {
+    position: absolute;
+    bottom: 1rem;
+    left: 5%;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    opacity: 0.6;
+}
+
+.scroll-arrow {
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
+        transform: translateY(0);
+    }
+
+    40% {
+        transform: translateY(5px);
+    }
+
+    60% {
+        transform: translateY(3px);
+    }
+}
+
+/* 4. Right Content: 3D Visual Container */
+.hero-visual {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    /* Canvas will be positioned absolutely inside or fill */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#hero-canvas {
+    width: 100%;
+    height: 100%;
+    outline: none;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+        padding-top: 100px;
+        /* Space for nav */
+    }
+
+    .hero-text-content {
+        align-items: flex-start;
+        /* Align text left */
+        padding-right: 0;
+        z-index: 3;
+    }
+
+    .hero-visual {
+        position: absolute;
+        top: 0;
+        right: -20%;
+        /* Offset to side on tablet */
+        width: 60%;
+        opacity: 0.6;
+        z-index: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-premium {
+        align-items: flex-start;
+        /* Top align for mobile */
+    }
+
+    .hero-visual {
+        top: 10%;
+        right: -30%;
+        width: 80%;
+        opacity: 0.4;
+    }
+
+    .hero-headline {
+        font-size: 3rem;
+    }
+
+    .hero-cta-group {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

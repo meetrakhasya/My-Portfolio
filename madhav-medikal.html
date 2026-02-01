@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madhav Medikal | Case Study</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .navbar {
+            mix-blend-mode: normal;
+        }
+
+        .social-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .social-grid-3 img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .social-grid-3 img:hover {
+            transform: scale(1.02);
+        }
+
+        @media (max-width: 768px) {
+            .social-grid-3 {
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body class="case-study-page">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo"><a href="index.html">MR</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li>
+                <a href="about.html">About Us
+                    <svg class="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M1 1L5 5L9 1"></path>
+                    </svg>
+                </a>
+            </li>
+            <li><a href="services.html">Services</a></li>
+            <li>
+                <a href="projects.html" class="active">Projects
+                    <svg class="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M1 1L5 5L9 1"></path>
+                    </svg>
+                </a>
+            </li>
+            <li><a href="contact.html">Contacts</a></li>
+            <li class="nav-separator"></li>
+
+            <li>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="cs-hero">
+        <div class="cs-hero-bg">
+            <img src="Group 17.png" alt="Madhav Medikal Hero">
+            <div class="overlay"></div>
+        </div>
+        <!-- <div class="cs-hero-content fade-up">
+            <p class="role-badge">Brand Identity / Packaging</p>
+            <h1>Madhav Medikal<span class="dot">.</span></h1>
+            <p class="cs-subheadline">Medical Branding & Retail Experience</p>
+        </div> -->
+    </header>
+
+    <!-- Project Overview -->
+    <section class="cs-overview section">
+        <div class="overview-grid fade-up">
+            <div class="overview-item">
+                <h3>Client</h3>
+                <p>Madhav Medikal</p>
+            </div>
+            <div class="overview-item">
+                <h3>Timeline</h3>
+                <p>2024</p>
+            </div>
+            <div class="overview-item">
+                <h3>Services</h3>
+                <p>Visual Identity<br>Post Design<br>Retail Graphics</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenge & Strategy -->
+    <section class="cs-details section">
+        <div class="container fade-up">
+            <h2 class="section-title">The Prescription</h2>
+            <div class="text-content">
+                <p class="big-text">"Trust, Care, and Modernity."</p>
+                <p>Madhav Medikal needed a brand identity that communicates trust and professionalism while standing out
+                    in the retail pharmacy space. The design uses clean lines, a medical-inspired color palette, and
+                    clear typography to ensure legibility and confidence.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Gallery -->
+    <section class="cs-social section">
+        <div class="container fade-up">
+            <h2 class="section-title">Brand Gallery</h2>
+            <div class="social-grid-3">
+                <img src="Madhav medikal/Artboard 1.png" alt="Brand Identity">
+                <img src="Madhav medikal/Artboard 2.png" alt="Stationery">
+                <img src="Madhav medikal/Artboard 3.png" alt="Packaging">
+                <img src="Madhav medikal/Artboard 4.png" alt="Products">
+                <img src="Madhav medikal/Artboard 5.png" alt="Signage">
+                <img src="Madhav medikal/Artboard 6.png" alt="Retail">
+                <img src="Madhav medikal/Artboard 7.png" alt="Marketing">
+                <img src="Madhav medikal/Artboard 8.png" alt="Posters">
+                <img src="Madhav medikal/Artboard 9.png" alt="Environment">
+                <img src="Madhav medikal/Artboard 10.png" alt="Details">
+                <img src="Madhav medikal/Artboard 12.png" alt="Mockups">
+                <img src="Madhav medikal/Artboard 13.png" alt="Final">
+                <img src="Madhav medikal/Artboard 14.png" alt="Concept">
+                <img src="Madhav medikal/Artboard 15.png" alt="Visuals">
+                <img src="Madhav medikal/Artboard 16.png" alt="Brand Book">
+                <img src="Madhav medikal/Artboard 17.png" alt="Elements">
+                <img src="Madhav medikal/Artboard 18.png" alt="Logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- MORE PROJECTS -->
+    <section class="section portfolio-section" style="padding-top: 0;">
+        <h2 class="section-title fade-up" style="font-size: 2rem; margin-bottom: 2rem;">More Selected Works</h2>
+        <div class="horizontal-scroll-container">
+            <div class="scroll-track">
+                <!-- Project 1: Motion Flux -->
+                <div class="project-card-scroll fade-up" onclick="window.location.href='motion-flux.html'">
+                    <div class="project-image">
+                        <img src="Group 20.png" alt="Motion Flux">
+                    </div>
+                    <div class="project-info">
+                        <h3>Motion Flux</h3>
+                        <p>Motion Graphics</p>
+                    </div>
+                </div>
+
+                <!-- Project 2: Vaidic Tea -->
+                <div class="project-card-scroll fade-up" onclick="window.location.href='vaidic-tea.html'">
+                    <div class="project-image">
+                        <img src="Vaidic Tea/Group 8.png" alt="Vaidic Tea">
+                    </div>
+                    <div class="project-info">
+                        <h3>Vaidic Tea</h3>
+                        <p>Branding</p>
+                    </div>
+                </div>
+
+                <!-- Project 3: dldCompany -->
+                <div class="project-card-scroll fade-up" onclick="window.location.href='dldcompany.html'">
+                    <div class="project-image">
+                        <img src="dldCompany/Group 3.png" alt="dldCompany">
+                    </div>
+                    <div class="project-info">
+                        <h3>dldCompany</h3>
+                        <p>Visual Identity</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content fade-up">
+            <p class="copyright">© 2026 Meet Rakhasya.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+<svg width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#080808" />
+  
+  <!-- Product 1 -->
+  <rect x="200" y="400" width="250" height="400" fill="#111" stroke="#537e33" stroke-width="2" />
+  <text x="325" y="600" font-family="Arial" font-size="24" fill="white" text-anchor="middle">Sleep Magic</text>
+  
+  <!-- Product 2 -->
+  <rect x="500" y="350" width="250" height="400" fill="#111" stroke="#537e33" stroke-width="2" />
+  <text x="625" y="550" font-family="Arial" font-size="24" fill="white" text-anchor="middle">Brain Glow</text>
+  
+  <!-- Product 3 -->
+  <rect x="800" y="300" width="250" height="400" fill="#111" stroke="#537e33" stroke-width="2" />
+  <text x="925" y="500" font-family="Arial" font-size="24" fill="white" text-anchor="middle">Metabolism</text>
+
+   <!-- Product 4 -->
+  <rect x="1100" y="350" width="250" height="400" fill="#111" stroke="#537e33" stroke-width="2" />
+  <text x="1225" y="550" font-family="Arial" font-size="24" fill="white" text-anchor="middle">Hormonal</text>
+
+   <!-- Product 5 -->
+  <rect x="1400" y="400" width="250" height="400" fill="#111" stroke="#537e33" stroke-width="2" />
+  <text x="1525" y="600" font-family="Arial" font-size="24" fill="white" text-anchor="middle">Smart Blood</text>
+
+</svg>
